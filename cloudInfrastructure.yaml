@@ -3,7 +3,8 @@ Description: 'CloudFormation template for AWS infrastructure with VPC, subnets, 
 
 Parameters:
   KeyPairName:
-    Type: String
+    Type: AWS::EC2::KeyPair::KeyName
+    Default: vockey
     Description: Name of an existing EC2 KeyPair
     ConstraintDescription: Must be the name of an existing EC2 KeyPair
 
